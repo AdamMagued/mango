@@ -14,17 +14,17 @@ func (m *mockBuilder) Heading(section uint, title, description string, ts time.T
 	m.date = ts
 }
 
-func (m *mockBuilder) Paragraph()                     {}
-func (m *mockBuilder) Indent(n int)                  {}
-func (m *mockBuilder) IndentEnd()                    {}
+func (m *mockBuilder) Paragraph()                      {}
+func (m *mockBuilder) Indent(n int)                    {}
+func (m *mockBuilder) IndentEnd()                      {}
 func (m *mockBuilder) TaggedParagraph(indentation int) {}
-func (m *mockBuilder) List(text string)              {}
-func (m *mockBuilder) Section(text string)           {}
-func (m *mockBuilder) EndSection()                   {}
-func (m *mockBuilder) Text(text string)              {}
-func (m *mockBuilder) TextBold(text string)          {}
-func (m *mockBuilder) TextItalic(text string)        {}
-func (m *mockBuilder) String() string                { return "" }
+func (m *mockBuilder) List(text string)                {}
+func (m *mockBuilder) Section(text string)             {}
+func (m *mockBuilder) EndSection()                     {}
+func (m *mockBuilder) Text(text string)                {}
+func (m *mockBuilder) TextBold(text string)            {}
+func (m *mockBuilder) TextItalic(text string)          {}
+func (m *mockBuilder) String() string                  { return "" }
 
 func TestManPageDateDefault(t *testing.T) {
 	os.Unsetenv("SOURCE_DATE_EPOCH")

@@ -10,7 +10,6 @@ import (
 	"time"
 )
 
-
 // ManPage represents a man page generator.
 type ManPage struct {
 	Root            Command
@@ -31,7 +30,6 @@ func (m *ManPage) WithDate(t time.Time) *ManPage {
 func (m *ManPage) SetDate(t time.Time) {
 	m.date = &t
 }
-
 
 // Command represents a command.
 type Command struct {
@@ -243,7 +241,6 @@ func (m ManPage) Build(w Builder) string {
 	}
 
 	w.Heading(m.section, m.Root.Name, m.description, date)
-
 
 	w.Section("Name")
 	w.Text(m.Root.Name + " - " + m.description)
